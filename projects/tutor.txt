@@ -1,0 +1,13 @@
+Multi-Language Tutor
+
+An academic educational web application supporting English, Hindi, Kannada, Tamil and Telugu.
+
+My work: Developed learning, quiz and translation features, chatbot assistance and local-storage progress tracking in a responsive interface.
+
+Tools: HTML, CSS, JavaScript, Node.js
+
+Design considerations: Language choice should be visible and easy to change. Short learning tasks and clear progress feedback help structure the experience.
+
+Next steps: Attach actual app screenshots and source code; evaluate navigation with learners.
+
+Original files not attached.
