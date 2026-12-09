@@ -1,0 +1,13 @@
+Network Speed Test
+
+A Java project explored during programming practice.
+
+My work: Worked on a network speed test project using Java.
+
+Tools: Java, networking fundamentals
+
+Design considerations: Connection measurements need understandable units and clear explanations of test conditions.
+
+Next steps: Attach the original code, methodology and verified test results.
+
+Original files not attached.
