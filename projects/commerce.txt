@@ -1,0 +1,13 @@
+E-commerce website UI/UX
+
+An academic interface design project for an e-commerce website.
+
+My work: Designed homepage, product, login and checkout screens with an emphasis on navigation and accessibility.
+
+Tools: Figma
+
+Design considerations: A clear hierarchy, visible product information and a predictable checkout sequence are useful design priorities for an online store.
+
+Next steps: Validate the actual prototype with users and record findings; attach original Figma screens.
+
+Original files not attached.
