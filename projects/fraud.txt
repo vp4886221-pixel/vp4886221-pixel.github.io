@@ -1,0 +1,13 @@
+Intelligent risk-based UPI fraud prevention
+
+Academic project addressing suspicious UPI activity and payment security.
+
+My work: Explored machine learning-based analysis of transaction patterns to identify suspicious activity and generate risk scores.
+
+Tools: Machine learning concepts, risk scoring
+
+Design considerations: Risk indicators should be communicated clearly without implying that a score is proof of fraud.
+
+Next steps: Add the actual project documentation, dataset details, evaluation and implementation evidence.
+
+Original files not attached.
