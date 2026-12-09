@@ -1,0 +1,13 @@
+Secure file transmission
+
+An academic project listed in my earlier portfolio.
+
+My work: Explored secure file transmission using public-key encryption.
+
+Tools: Public-key encryption
+
+Design considerations: A secure file-sharing experience should explain which data is being protected and make the transfer state understandable.
+
+Next steps: Attach implementation files and confirm encryption design and testing details.
+
+Original files not attached.
