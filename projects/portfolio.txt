@@ -1,0 +1,13 @@
+Personal portfolio website
+
+A student website project built using HTML and CSS.
+
+My work: Created a responsive layout showcasing technical skills, academic projects and certifications on desktop and mobile.
+
+Tools: HTML, CSS
+
+Design considerations: Project visibility and readable hierarchy matter more than decorative effects. The new portfolio applies that principle.
+
+Next steps: Publish the source and add genuine project links as they become available.
+
+Original files not attached.
